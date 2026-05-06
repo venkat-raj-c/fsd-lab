@@ -1,0 +1,49 @@
+{
+<<<<<<< HEAD
+  "name": "simple-blog",
+  "version": "1.0.0",
+  "description": "A simple React blog website",
+=======
+  "name": "firstone",
+  "private": true,
+  "version": "0.0.0",
+>>>>>>> e3f85397d0ce9dd37d0b006835813dd748fa0ab0
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+<<<<<<< HEAD
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+=======
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.13.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react-swc": "^4.2.2",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "vite": "^7.2.4"
+>>>>>>> e3f85397d0ce9dd37d0b006835813dd748fa0ab0
+  }
+}

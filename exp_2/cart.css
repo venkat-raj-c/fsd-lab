@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+}
+
+.container {
+    width: 400px;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+    width: 120px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eef1f7;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.qty-btn {
+    background: #2196F3;
+    margin: 0 3px;
+}
+
+.remove {
+    background: #e74c3c;
+}
+
+.clear {
+    background: #555;
+    margin-top: 10px;
+}

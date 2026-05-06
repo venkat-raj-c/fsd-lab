@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link href="vote.css" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Voting System</title>
+
+  <script src="vote.js" defer></script>
+</head>
+
+<body>
+  <div class="box">
+    <h2>Online Voting Registration</h2>
+
+    <form id="regForm">
+      <label>Name</label>
+      <input type="text" id="name" required>
+
+      <label>Email</label>
+      <input type="email" id="email" required>
+
+      <label>Phone Number</label>
+      <input type="text" id="phone" maxlength="10" required>
+
+      <label>Father Name</label>
+      <input type="text" id="father" required>
+
+      <label>Mother Name</label>
+      <input type="text" id="mother" required>
+
+      <label>Aadhaar Number</label>
+      <input type="text" id="aadhaar" maxlength="12" required>
+
+      <label>Pincode</label>
+      <input type="text" id="pincode" maxlength="6" required>
+
+      <label>Voter ID</label>
+      <input type="text" id="voterId" onblur="voterIdValidation()" required>
+
+      <label>Date of Birth</label>
+      <input type="date" id="dob" onchange="calculateAge()" required>
+
+      <label>Age</label>
+      <input type="text" id="age" readonly>
+
+      <label>Street</label>
+      <input type="text" id="street" required>
+
+      <label>Legislative Assembly</label>
+      <input type="text" id="assembly" required>
+
+      <label>State / Union Territory</label>
+      <select id="state" required>
+        <option value="">Select State</option>
+        <option>Tamil Nadu</option>
+        <option>Karnataka</option>
+        <option>Kerala</option>
+        <option>Andhra Pradesh</option>
+        <option>Telangana</option>
+        <option>Puducherry</option>
+        <option>Maharashtra</option>
+        <option>Delhi</option>
+        <option>Rajasthan</option>
+        <option>Punjab</option>
+        <option>Uttar Pradesh</option>
+        <option>Madhya Pradesh</option>
+        <option>Haryana</option>
+        <option>Himachal Pradesh</option>
+        <option>Uttarakhand</option>
+        <option>Jammu and Kashmir</option>
+        <option>Ladakh</option>
+        <option>West Bengal</option>
+        <option>Chandigarh</option>
+        <option>Bihar</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="output"></div>
+  </div>
+</body>
+</html>
